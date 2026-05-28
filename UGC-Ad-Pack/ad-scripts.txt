@@ -1,0 +1,69 @@
+SCRIPT 1
+
+Hook:
+“My skin was looking super dull lately…”
+
+Problem:
+“College stress and lack of sleep completely messed up my skin.”
+
+Solution:
+“Then I started using Mamaearth Vitamin C Face Wash every morning.”
+
+CTA:
+“Try this if your skin needs a fresh start too.”
+
+SCRIPT 2
+
+Hook:
+“This is the only face wash I repurchased.”
+
+Problem:
+“Most face washes made my skin feel dry.”
+
+Solution:
+“But this one actually makes my skin feel fresh and clean.”
+
+CTA:
+“Definitely worth trying once.”
+
+SCRIPT 3
+
+Hook:
+“POV: your skincare finally starts working.”
+
+Problem:
+“My skin looked tired after classes all day.”
+
+Solution:
+“I started washing my face with this after coming home.”
+
+CTA:
+“Your skin might actually love this.”
+
+SCRIPT 4
+
+Hook:
+“I didn’t expect this to work so well…”
+
+Problem:
+“My skin felt oily and dull every day.”
+
+Solution:
+“This face wash made my skin feel healthier within weeks.”
+
+CTA:
+“Add this to your skincare routine.”
+
+SCRIPT 5
+
+Hook:
+“If your skin feels tired lately, listen to this.”
+
+Problem:
+“Late nights and screen time ruined my skin.”
+
+Solution:
+“This helped my skin feel refreshed again.”
+
+CTA:
+“Try it and see the difference yourself.”

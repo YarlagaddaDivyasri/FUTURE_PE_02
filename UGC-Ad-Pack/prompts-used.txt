@@ -1,0 +1,49 @@
+# PROMPTS USED
+
+## Prompt 1
+
+Generate 10 short Instagram Reel hooks for a UGC ad about Mamaearth Vitamin C Face Wash.
+
+## Prompt 2
+
+Create 5 Instagram Reel style ad scripts for Mamaearth Vitamin C Face Wash.
+
+## Prompt 3
+
+Generate 5 Instagram captions for a UGC skincare ad.
+
+## Prompt 4
+
+Generate CTA lines for Instagram skincare ads.
+
+## Prompt 5
+
+Write conversational UGC-style skincare scripts for Gen Z audiences.
+
+---
+
+# MASTER PROMPT
+
+Act like a professional UGC creator, social media marketer, and performance marketing expert.
+
+Create a complete UGC Ad Content Pack for:
+
+Product: Mamaearth Vitamin C Face Wash
+
+Generate:
+
+* Hooks
+* UGC Scripts
+* CTAs
+* Captions
+* Marketing Angles
+* Reel Ideas
+
+Style:
+
+* Conversational
+* Human
+* Relatable
+* Gen Z friendly
+* Instagram Reel optimized
+
